@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>狛江で教室をひらくなら｜1時間1,000円・定期利用OKのレンタルスペース アトリエFREE</title>
 <meta name="description" content="小田急線 狛江駅から徒歩6分。ベビーマッサージやリトミック、占い、ハンドメイド、終活講座などの教室を、1時間1,000円からひらけるレンタルスペース「アトリエFREE」。9時〜21時・定休日なし。月4回以上の定期利用なら1日5,000円。見学のご相談はお気軽に。">
-<!-- 仮公開中：本公開のときにこの1行と下の「draft-bar」を消す -->
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://aibiztrain.github.io/atelierfree/">
 <meta property="og:url" content="https://aibiztrain.github.io/atelierfree/">
 <meta property="og:type" content="website">
@@ -22,7 +20,6 @@
   /* アトリエFREEの部屋の色：ブルーグレーの壁・木の枠・白い天井 */
   --bg:#f9f7f4; --paper:#ffffff; --ink:#343a45; --sub:#69707c; --line:#e3e1dc;
   --blue:#56708f; --blue-d:#435a78; --blue-l:#e9eff6; --wood:#a3876b; --wood-l:#f4eee6;
-  --tbd:#fff3b0;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -30,7 +27,6 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",s
 h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;line-height:1.45;margin:0}
 a{color:var(--blue-d)}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-.tbd{background:var(--tbd);padding:0 .25em;border-radius:3px}
 header.top{position:sticky;top:0;z-index:10;background:rgba(251,248,243,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-family:"Zen Maru Gothic";font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
@@ -49,6 +45,10 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .chips li b{color:var(--blue-d);font-size:18px}
 .photo{background:repeating-linear-gradient(45deg,#f1ebe2 0 12px,#f6f1ea 12px 24px);border:2px dashed #d8ccbb;border-radius:18px;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px;text-align:center;padding:16px}
 .hero .photo{height:260px;margin-top:36px}
+.lesson{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.lesson img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 55%;border-radius:18px}
+.lesson img:last-child{object-position:center 30%}
+@media (max-width:600px){.lesson{gap:10px}.lesson img{border-radius:12px}}
 .hero-img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center 62%;border-radius:18px;margin-top:36px;box-shadow:0 10px 30px rgba(52,58,69,.12)}
 section{padding:64px 0}
 section.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -108,7 +108,6 @@ footer{padding:28px 0;font-size:13px;color:var(--sub);text-align:center}
 </style>
 </head>
 <body>
-<div class="draft-bar" style="background:#fff3b0;color:#3a332c;text-align:center;font-size:13px;font-weight:700;padding:8px 16px">これはサイト案（確認用）です。写真は後日入ります。</div>
 
 <header class="top">
   <div class="wrap">
@@ -181,7 +180,10 @@ footer{padding:28px 0;font-size:13px;color:var(--sub);text-align:center}
       <div class="card"><h3>小学生向けの塾</h3><p>放課後の時間帯に、毎週の定期クラスとして。駐輪場もあります。</p></div>
       <div class="card"><h3>ヨガ・ピラティス</h3><p>マットを持ち込んで、からだを整えるレッスンに。</p></div>
     </div>
-    <div class="photo" style="height:200px;margin-top:22px">［写真］実際にレッスンをしている様子（生徒さんの顔が写らない角度で）</div>
+    <div class="lesson">
+      <img src="img/lesson-01.jpg" loading="lazy" alt="赤ちゃんと一緒に、マットに座って体を動かしている親子レッスンの様子">
+      <img src="img/lesson-02.jpg" loading="lazy" alt="4人でマットを広げてヨガのレッスンをしている様子">
+    </div>
   </div>
 </section>
 
@@ -280,6 +282,7 @@ footer{padding:28px 0;font-size:13px;color:var(--sub);text-align:center}
   "name": "レンタルスペース アトリエFREE",
   "description": "小田急線 狛江駅徒歩6分。1時間1,000円から、教室の定期利用にも使えるレンタルスペース。",
   "address": {"@type": "PostalAddress", "streetAddress": "東和泉2-13-6", "addressLocality": "狛江市", "addressRegion": "東京都", "addressCountry": "JP"},
+  "image": "https://aibiztrain.github.io/atelierfree/img/room-01.jpg",
   "openingHours": "Mo-Su 09:00-21:00",
   "paymentAccepted": "PayPay",
   "priceRange": "¥1,000〜/時間",
